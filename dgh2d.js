@@ -26,7 +26,7 @@ const ENVIRONMENT_IS_SHELL = false;
 
 // --pre-jses are emitted after the Module integration code, so that they can
 // refer to Module (if they choose; they can also define Module)
-// include: C:\Users\Gary\AppData\Local\Temp\tmp9q5a0f6u.js
+// include: C:\Users\Gary\AppData\Local\Temp\tmpeeqz2gnm.js
 
   if (!Module['expectedDataFileDownloads']) Module['expectedDataFileDownloads'] = 0;
   Module['expectedDataFileDownloads']++;
@@ -167,7 +167,7 @@ Module['FS_createPath']("/dgh2d/assets", "tiles", true, true);
 
   })();
 
-// end include: C:\Users\Gary\AppData\Local\Temp\tmp9q5a0f6u.js
+// end include: C:\Users\Gary\AppData\Local\Temp\tmpeeqz2gnm.js
 
 
 var programArgs = [];
@@ -612,7 +612,7 @@ async function createWasm() {
   
       // Only cache full string reads (when maxBytesToRead is omitted).
       // We use `== null` here since its shorter than `=== undefined`
-      var useCache = maxBytesToRead == null && ptr >= 1024 && ptr < 591136;
+      var useCache = maxBytesToRead == null && ptr >= 1024 && ptr < 591264;
       if (useCache) {
         var rtn = UTF8ToString_cache[ptr];
         if (rtn != null) {
